@@ -19,5 +19,8 @@ A entrada e saída são feitas utilizando **JOptionPane** (caixas de diálogo).
    ```bash
    javac src/vetorNumeros/app/ProgramaPrincipal.java
 
+## 🛠️ Tecnologias utilizadas
+- ☕ Java
+- 💬 JOptionPane (entrada e saída gráfica)
 
 
