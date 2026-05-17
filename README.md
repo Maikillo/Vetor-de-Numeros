@@ -23,4 +23,8 @@ A entrada e saída são feitas utilizando **JOptionPane** (caixas de diálogo).
 - ☕ Java
 - 💬 JOptionPane (entrada e saída gráfica)
 
+## 👨‍🎓 Autor 
+- Marcos Mendes
+
+
 
