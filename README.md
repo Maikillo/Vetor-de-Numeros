@@ -3,11 +3,12 @@
 ## 📌 Descrição
 Este programa em Java lê **5 números inteiros** digitados pelo usuário e realiza operações como:
 
-- Identificar o **maior número** digitado
-- Identificar o **menor número** digitado
-- Calcular a **soma** de todos os números
-- Calcular a **média**
-- Separar e exibir os **números pares** e os **números ímpares**
+- ✅ Calcular a **soma** dos números
+- 📈 Determinar o **maior** e o **menor** número
+- ⚖️ Calcular a **média**
+- 🔢 Contar quantos números são **pares** e quantos são **ímpares**
+
+A entrada e saída são feitas utilizando **JOptionPane** (caixas de diálogo gráficas).
 
 A entrada e saída são feitas utilizando **JOptionPane** (caixas de diálogo).
 
