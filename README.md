@@ -1,30 +1,21 @@
-# Vetor de Números em Java
+# Analisador de vetor em Java
 
-## 📌 Descrição
-Este programa em Java lê **5 números inteiros** digitados pelo usuário e realiza operações como:
+Aplicativo didático com diálogos Swing para ler cinco inteiros e calcular soma, média decimal, maior/menor e pares/ímpares.
 
-- ✅ Calcular a **soma** dos números
-- 📈 Determinar o **maior** e o **menor** número
-- ⚖️ Calcular a **média**
-- 🔢 Contar quantos números são **pares** e quantos são **ímpares**
+## Tecnologias
 
-A entrada e saída são feitas utilizando **JOptionPane** (caixas de diálogo gráficas).
+Java e Swing.
 
-A entrada e saída são feitas utilizando **JOptionPane** (caixas de diálogo).
+## Executar
 
----
+Com JDK 17+: `javac -encoding UTF-8 -d out src/vetorNumeros/app/ProgramaPrincipal.java src/vetorNumeros/service/VetorService.java` e `java -cp out vetorNumeros.app.ProgramaPrincipal`. Requer sessão gráfica; Cancelar encerra sem falha.
 
-## ▶️ Como executar
-1. Compile o programa:
-   ```bash
-   javac src/vetorNumeros/app/ProgramaPrincipal.java
+## Escopo
 
-## 🛠️ Tecnologias utilizadas
-- ☕ Java
-- 💬 JOptionPane (entrada e saída gráfica)
+Projeto de estudo de Marcos Mendes. O objetivo é demonstrar os conceitos presentes no código; funcionalidades ainda ausentes não são anunciadas como prontas. Não utilize dados pessoais reais em exemplos.
 
-## 👨‍🎓 Autor 
-- Marcos Mendes
+Repositório: [java-array-analyzer](https://github.com/Maikillo/java-array-analyzer).
+
 
 
 
